@@ -1,0 +1,321 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-shadow: 1px 1px 0px white,
+        -1px -1px 0px white,
+        1px -1px 0px white,
+        -1px 1px 0px white,
+        2px 2px 0px rgb(31, 120, 255),
+        -2px -2px 0px rgb(31, 120, 255),
+        2px -2px 0px rgb(31, 120, 255),
+        -2px 2px 0px rgb(31, 120, 255);
+}
+
+body {
+    background: #e1e1e1;
+}
+
+.hide {
+    display: none !important;
+}
+
+.main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    background-color: rgb(31, 120, 255);
+    display: flex;
+    align-items: center;
+    padding: .5rem 1rem;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    list-style-type: none;
+    gap: 1rem;
+}
+
+.navbar a {
+    color: rgb(31, 120, 255);
+    background: white;
+    padding: .5rem 1rem;
+    border-radius: .4rem;
+    text-decoration: none;
+    border: rgb(31, 120, 255) 2px solid;
+    box-shadow: 1px 1px 0px white,
+        -1px -1px 0px white,
+        1px -1px 0px white,
+        -1px 1px 0px white;
+}
+
+.logo img {
+    width: 60px;
+    filter: brightness(100);
+}
+
+
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6rem;
+    padding: 2rem;
+}
+
+.hero .heroTop {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.buttonCTA {
+    background: rgb(31, 120, 255);
+    color: white;
+    padding: .7rem 1.2rem;
+    border-radius: .8rem;
+    border: white solid 2px;
+    box-shadow: 2px 2px 0px rgb(31, 120, 255),
+        -2px -2px 0px rgb(31, 120, 255),
+        2px -2px 0px rgb(31, 120, 255),
+        -2px 2px 0px rgb(31, 120, 255);
+}
+
+.Program {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+}
+
+.Program .card {
+    background-color: rgb(31, 120, 255);
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6rem;
+    border-radius: 1rem;
+    border: white solid 2px;
+    box-shadow: 2px 2px 0px rgb(31, 120, 255),
+        -2px -2px 0px rgb(31, 120, 255),
+        2px -2px 0px rgb(31, 120, 255),
+        -2px 2px 0px rgb(31, 120, 255);
+    
+}
+
+.cardTop {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.cardTitle {
+    color: white;
+    text-shadow: 2px 2px 0px rgb(0, 0, 0),
+        -2px -2px 0px rgb(0, 0, 0),
+        2px -2px 0px rgb(0, 0, 0),
+        -2px 2px 0px rgb(0, 0, 0);
+}
+
+.btnDetail {
+    background: rgb(31, 120, 255);
+    background: white;
+    padding: .5rem 1rem;
+    border-radius: .4rem;
+    text-decoration: none;
+    border: rgb(31, 120, 255) 2px solid;
+    box-shadow: 1px 1px 0px white,
+        -1px -1px 0px white,
+        1px -1px 0px white,
+        -1px 1px 0px white;
+}
+
+.announce {
+    background: white;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    margin-top: 3rem;
+    gap: 1rem;
+    padding: .6rem;
+    border-radius: 1rem;
+}
+
+.item {
+    background: white;
+    border: white solid 2px;
+    box-shadow: 2px 2px 0px rgb(31, 120, 255),
+        -2px -2px 0px rgb(31, 120, 255),
+        2px -2px 0px rgb(31, 120, 255),
+        -2px 2px 0px rgb(31, 120, 255);
+    border-radius: .5rem;
+    padding: .6rem;
+}
+
+.itemTop {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer {
+    margin-top: 3rem;
+    width: 100%;
+    background-color: rgb(31, 120, 255);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+@media (max-width: 400px) {
+
+    .navbar {
+        /* background: orange; */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .navbar .logo img {
+        width: 50px;
+    }
+
+    .navbar ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .navbar li {
+        /* width: 370px; */
+    }
+
+
+    .navbar a {
+        width: 500px;
+        text-decoration: none;
+        /* color: green; */
+        /* background-color: white; */
+        padding: .4rem .8rem;
+        border-radius: .5rem;
+
+    }
+
+    .hero {
+        /* background: #e1e1e1; */
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1rem 2rem;
+    }
+
+    .hero .buttonCTA {
+        /* background-color: green; */
+        /* color: white; */
+        padding: .4rem 1rem;
+        border-radius: .4rem;
+        /* border: 2px white solid; */
+    }
+
+    #ProgramKeahlian {
+        margin-top: 5rem !important;
+        display: grid !important;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 1rem;
+    }
+
+    .card {
+        width: 300px !important;
+        height: 200px !important;
+        border-radius: 1rem !important;
+        /* border: 2px solid white !important; */
+        /* background-color: rgb(85, 177, 51); */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        padding: 1rem;
+        text-align: center;
+        gap: 2rem !important;
+
+    }
+
+    .btnDetail {
+        /* background-color: orange; */
+        padding: .5rem 1rem;
+        border-radius: .4rem;
+    }
+
+    .announce {
+        /* background-color: white; */
+        max-width: 380px;
+        display: flex;
+        flex-direction: column;
+        gap: .4rem;
+        padding: .4rem;
+        margin-top: 1rem;
+        border-radius: 1rem;
+    }
+
+    .item {
+        background: white;
+        /* border: rgb(120, 120, 254) solid 2px; */
+        border-radius: 1rem;
+        padding: .4rem;
+    }
+
+    .item .itemTop {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* background-color: rgb(129, 129, 252); */
+        width: 100%;
+        margin-top: 1rem;
+        padding: .5rem;
+    }
+
+    .menuText {
+        position: absolute;
+        right: 20px;
+        top: 35px;
+        color: white;
+    }
+}
